@@ -1,0 +1,176 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &3791674559666559589
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3791674559666559588}
+  - component: {fileID: 3791674559666559594}
+  - component: {fileID: 3791674559666559595}
+  m_Layer: 5
+  m_Name: 1_Bold
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &3791674559666559588
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3791674559666559589}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 2944}
+  m_SizeDelta: {x: 200, y: 50}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!222 &3791674559666559594
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3791674559666559589}
+  m_CullTransparentMesh: 0
+--- !u!114 &3791674559666559595
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3791674559666559589}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: "Inspiration \u2013 for everyone\r\n\n\rWorld-class landscapes with the
+    power to inspire everyone, they\u2019ve been designated on behalf of the entire
+    nation because of their special qualities.\r\nStunning natural beauty, beautiful
+    wildlife and fascinating cultural heritage make these living and working landscapes
+    truly unique.\r\n\r\nOne big family\r\n\r\nThere are 15 National Parks in the
+    UK and each one has been designated as a protected landscape because of its special
+    qualities.\r\nEach National Park is different and remarkable in its own way,
+    but all work together as part of a big family.\r\nHere are five simple facts
+    to put you in the picture!\r\nThere are 10 National Parks in England, three in
+    Wales and two in Scotland, they are:\r\n\nEngland \u2013  Broads, Dartmoor, Exmoor,
+    Lake District, New Forest, Northumberland, North York Moors, Peak District, South
+    Downs and Yorkshire Dales.\r\nWales \u2013 Brecon Beacons, Pembrokeshire Coast,
+    and Snowdonia\r\nScotland \u2013 Cairngorms and Loch Lomond & The Trossachs.\r\nEach
+    National Park is administered by its own authority, but that authority does not
+    own all of the land in the Park.\r\nThe 15 National Parks have thousands of kilometres
+    of public rights of way over 1,300km of which is designated as suitable for those
+    of us with accessibility issues  \u2013 giving people incredible opportunities
+    to explore these amazing spaces.\r\nThe UK\u2019s National Parks are oases for
+    wildlife \u2013 hosting over 330 conservation projects in 2019/20. We work together
+    as National Parks UK \u2013 working in unison for the benefit of nature and people.\r\nFind
+    out where National Parks began\r\n\r\nNot ours \u2013 but ours to look after\r\n\n\rConservation,
+    enhancement, sustainability, enjoyment \u2013 four words that sit at the heart
+    of all National Parks.\r\nFunded by central government, National Parks have specific
+    purposes that are enshrined in law.\r\nIn England and Wales they are:\r\nConserve
+    and enhance the natural beauty, wildlife and cultural heritage.\r\nPromote opportunities
+    for the understanding and enjoyment of the special qualities of national parks
+    by the public.\r\nIn carrying out these purposes, National Park Authorities are
+    also required to seek to foster the economic and social well-being of local communities
+    in the National Park.\r\nIn the case of the Broads there is an additional purpose,
+    namely protecting the interests of navigation, and all three purposes are given
+    equal priority.\r\nFor the Scottish Parks there are four aims:\r\nTo conserve
+    and enhance the natural and cultural heritage of the area.\r\nTo promote sustainable
+    use of the natural resources of the area.\r\nTo promote understanding and enjoyment
+    (including enjoyment in the form of recreation) of the special qualities of the
+    area by the public.\r\nTo promote sustainable economic and social development
+    of the area\u2019s communities.\r\nWith the exception of the Broads National
+    Park, if there\u2019s a conflict between a park\u2019s purposes, greater weight
+    has to be given to the first purpose.\r\n\r\nDiscover more\r\nSpecial Qualities\r\nDiscover
+    the Special Qualities of National Parks and why they are the UKs most inspiring
+    landscapes.\r\n\r\nOur Rangers\r\nFind out about our Rangers.\r\n\r\nGreen recovery\r\nFind
+    out about Green Recovery across UK National Parks."
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: edbd1adfeefc1ed4497e439db69b3381, type: 2}
+  m_sharedMaterial: {fileID: -393555988523139087, guid: edbd1adfeefc1ed4497e439db69b3381, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 50
+  m_fontSizeBase: 50
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 18
+  m_fontSizeMax: 72
+  m_fontStyle: 0
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 256
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_wordSpacing: 0
+  m_lineSpacing: 10
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_enableWordWrapping: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 1
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 1
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: -377.70853, y: 0, z: -391.71167, w: -1908.6754}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
